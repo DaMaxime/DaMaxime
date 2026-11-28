@@ -8,4 +8,4 @@
 <a href="mailto:maxime.biraud@gmail.com"><img src="btn-sayhi.svg" height="44" alt="Say hi"></a>
 </p>
 
-<p align="center"><sub>Updated 29 Nov 2026 · by my agent</sub></p>
+<p align="center"><sub>CURRENT FOCUS · AI-UPDATED 29 NOV 2026</sub><br>Teaching Arsène to turn a message into a calendar event, in one tap.</p>
