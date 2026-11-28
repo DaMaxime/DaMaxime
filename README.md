@@ -1,16 +1,10 @@
-# Maxime
+<a href="https://damaxime.github.io"><img src="port.gif" width="100%" alt="Victoria Harbour at night, in pixels"></a>
 
-I build clean execution systems.
+### Maxime Biraud
 
-```text
-strategy -> execution -> build -> review -> knowledge
-```
+Creative technologist in Paris. Product @IBM.
 
-- multi-agent orchestration
-- automation
-- product systems
+**Arsène** · harnessing AI  
+**Wekepia** · job hunt autopilot
 
-Public:
-
-- [`openclaw-agents-docs`](https://github.com/DaMaxime/openclaw-agents-docs)  
-  A concrete OpenClaw staff pack with agents, config template, and Forge + OpenClaude runtime notes.
+[Portfolio](https://damaxime.github.io) · [LinkedIn](https://www.linkedin.com/in/maximebiraud) · [Say hi](mailto:maxime.biraud@gmail.com)
